@@ -1,6 +1,6 @@
 # ML Data Pipeline — Income Prediction on UCI Adult
 
-[![CI](https://github.com/auzzybuilds/ml-data-pipeline/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/auzzybuilds/ml-data-pipeline/actions/workflows/ci.yml)
+[![CI](https://github.com/verkstaddev/ml-data-pipeline/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/verkstaddev/ml-data-pipeline/actions/workflows/ci.yml)
 
 End-to-end tabular ML pipeline: download and verify UCI Adult, clean and featurize it, compare two models on a validation split, evaluate the winner once on the official test set, and serve predictions with FastAPI.
 
